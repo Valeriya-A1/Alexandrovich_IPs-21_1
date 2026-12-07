@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="CEConsole/CEConsole.csproj" />
+  <Project Path="libCompEmp.Tests/libCompEmp.Tests.csproj" />
+  <Project Path="libCompEmp/libCompEmp.csproj" />
+</Solution>
